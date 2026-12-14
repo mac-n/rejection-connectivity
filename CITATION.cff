@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+title: "Functional connectivity changes under repeated rejection"
+authors:
+  - family-names: McCombe
+    given-names: Niamh
+date-released: 2026-12-14
+url: "https://glassnest.ai/research/rejection-connectivity/"
+repository-code: "https://github.com/mac-n/rejection-connectivity"
+license: MIT
+type: software

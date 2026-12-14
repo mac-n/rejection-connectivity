@@ -32,3 +32,8 @@ It was run on Gemma 3 27B and OLMo 3 7B, using the repeated-rejection scenarios 
 The results in the write-up are frozen at 3 Dec 2026. Files dated later are side branches.
 
 This is research code as it was used during the sprint. Some paths point to the author's machine or to Google Colab.
+
+## Licence and citation
+
+MIT licence (see `LICENSE`). The files in `resources/gemma_needs_help/` keep their own MIT licence (Anna Soligo).
+If you use this work, please cite it: GitHub's "Cite this repository" button gives the reference (from `CITATION.cff`).
