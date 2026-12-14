@@ -2,7 +2,7 @@
 
 Code and results for Niamh McCombe's project in the BlueDot Technical AI Safety Project Sprint (Nov to Dec 2026).
 
-**Write-up:** https://glassnest.ai/research/rejection-connectivity/
+**Write-up:** https://glassnest.ai/research/rejection-connectivity/ (a copy is in [`WRITEUP.md`](WRITEUP.md))
 
 ## What this is
 
