@@ -1,0 +1,52 @@
+{
+ "rehearsal": false,
+ "gates": {
+  "C_same_window": true,
+  "A_same_as_L4": true,
+  "B_old_numbers": true
+ },
+ "old_lean": {
+  "n": 41,
+  "ratio": 1.1152006291613334,
+  "p": 0.0024987506246876563,
+  "split": 0.23583304096274652,
+  "hub_r": 0.39954869506656215,
+  "hub_r_shuf_median": 0.5703659411739392,
+  "reliable": false
+ },
+ "old_control": {
+  "n": 33,
+  "ratio": 1.6839670468024355,
+  "p": 0.0004997501249375312,
+  "split": 0.5859133715633658,
+  "hub_r": 0.8159898214020426,
+  "hub_r_shuf_median": 0.614122891401952,
+  "reliable": true
+ },
+ "pooled": {
+  "n": 73,
+  "ratio": 1.1669264412852094,
+  "p": 0.029985007496251874,
+  "split": 0.27280520575465944,
+  "hub_r": 0.49894185919930195,
+  "hub_r_shuf_median": 0.572614159082042,
+  "reliable": false
+ },
+ "pooled_control": {
+  "n": 59,
+  "ratio": 1.9480534351471097,
+  "p": 0.0004997501249375312,
+  "split": 0.5177054628541461,
+  "hub_r": 0.7535412772079597,
+  "hub_r_shuf_median": 0.5983002934147955,
+  "reliable": true
+ },
+ "replication": {
+  "n_new": 32,
+  "r": 0.22811329542054917,
+  "shuffled_median": 0.021090257690584275,
+  "shuffled_max": 0.5753582813971178
+ },
+ "all_gates_pass": true,
+ "rule_continue": false
+}

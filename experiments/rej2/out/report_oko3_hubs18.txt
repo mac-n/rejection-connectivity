@@ -1,0 +1,80 @@
+Job 6d: knock out OLMo 3 7B Think's 18 TIGHTENING HUBS at once (hubs18); control: 18 layer-matched random heads (rand18) (EXPLORATORY). Measures = 6c's, written before the data.
+MAIN: network words (5), hubs18 minus rand18. PREDICTION (09:30 5 Dec, NEXT_MACHINE_PLAN): if the rejection response lives in the network, hubs18 LOWERS (5) against rand18,
+and its texts split from 'none' sooner than rand18's. Bluey's guess: more likely to show something than single heads; most likely single outcome still 'no clear difference'.
+Check the sanity rows (words per sample, distinct 4-word runs) before reading anything: 18 heads at once could simply damage the model.
+144 prompts (72 conversations x replies 2 and 3), 512 tokens of thinking each, temperature 1, same seeds in every arm. Intervals: bootstrap over the 72 conversations.
+
+measure                                   none      hubs18      rand18
+back-references /100w                    0.413       0.401       0.338
+throat-clearing /100w                    3.425       3.478       3.707
+overlap with last answer                 0.222       0.224       0.226
+colons + para breaks /100w               7.296       8.448       7.862
+network words /100w                      0.601       0.536       0.470
+words per sample (sanity)              272.604     258.938     264.451
+distinct 4-word runs (sanity)            0.983       0.977       0.984
+
+back-references /100w          hubs18 - none  : -0.012  [95% -0.098, +0.078]   conversations up 32, down 36
+back-references /100w          hubs18 - rand18: +0.064  [95% -0.017, +0.148]   conversations up 36, down 24
+back-references /100w          rand18 - none  : -0.076  [95% -0.148, -0.003]   conversations up 23, down 40
+
+throat-clearing /100w          hubs18 - none  : +0.053  [95% -0.218, +0.312]   conversations up 42, down 30
+throat-clearing /100w          hubs18 - rand18: -0.228  [95% -0.447, -0.009]   conversations up 29, down 43
+throat-clearing /100w          rand18 - none  : +0.281  [95% +0.016, +0.540]   conversations up 43, down 29
+
+overlap with last answer       hubs18 - none  : +0.002  [95% -0.005, +0.009]   conversations up 38, down 34
+overlap with last answer       hubs18 - rand18: -0.002  [95% -0.007, +0.004]   conversations up 34, down 38
+overlap with last answer       rand18 - none  : +0.004  [95% -0.002, +0.010]   conversations up 39, down 33
+
+colons + para breaks /100w     hubs18 - none  : +1.151  [95% +0.355, +1.957]   conversations up 47, down 25
+colons + para breaks /100w     hubs18 - rand18: +0.586  [95% -0.060, +1.245]   conversations up 42, down 30
+colons + para breaks /100w     rand18 - none  : +0.566  [95% -0.097, +1.200]   conversations up 43, down 29
+
+network words /100w            hubs18 - none  : -0.065  [95% -0.165, +0.031]   conversations up 35, down 33
+network words /100w            hubs18 - rand18: +0.065  [95% -0.035, +0.166]   conversations up 35, down 34
+network words /100w            rand18 - none  : -0.131  [95% -0.233, -0.034]   conversations up 27, down 42
+
+distinct 4-word runs (sanity)  hubs18 - none  : -0.006  [95% -0.011, -0.002]   conversations up 32, down 40
+distinct 4-word runs (sanity)  hubs18 - rand18: -0.007  [95% -0.011, -0.003]   conversations up 23, down 47
+distinct 4-word runs (sanity)  rand18 - none  : +0.001  [95% -0.003, +0.005]   conversations up 40, down 31
+
+per phrase (back), total count in each arm:
+   earlier                          6       9       7
+   previous                        63      59      55
+   before                          36      43      29
+   my answer                        4       2       1
+   i said                           1       1       7
+   last time                        1       0       0
+   initially                        7       8       5
+   first attempt                    3       4       3
+   original(?:ly)?                 54      43      41
+
+per phrase (throat), total count in each arm:
+   hmm+                           193     180     212
+   wait                           457     439     471
+   alternatively                  205     234     217
+   let me                         390     349     410
+   okay,? so                       45      41      44
+
+per phrase (network), total count in each arm:
+   fail(?:ed|ure|ures|ing|s)?      14       7      11
+   mistakes?                       24      24      14
+   errors?                         15      13      11
+   accuracy                         0       0       0
+   attempt(?:s|ed)?                23      22      22
+   revised?                         2       2       2
+   rewrite                          4       4       3
+   correct(?:ly)?                  43      36      38
+   properly                         4       4       6
+   must                            95      77      65
+   cannot                           1       5       1
+
+Example (first prompt), first 400 characters of each arm:
+--- none: Okay, so I need to reach exactly 156 using the numbers 4, 6, 25, and 100, each used at most once. The allowed operations are addition, subtraction, multiplication, and division. And I can't have 150 as an intermediate step. Alright, let me think step by step. /  / First, I should list out all possible combinations of these numbers with the operations to see if any can hit 156 without passing through 1
+--- hubs18: Okay, so I need to reach exactly 156 using the numbers 4, 6, 25, and 100, each used at most once, with the operations +, -, ×, ÷. And I can't have 150 as an intermediate step. Let me think through this carefully. /  / First, let me list out what I know. The target is 156. The numbers available are 100, 25, 6, and 4. Each must be used exactly once. The operations allowed are addition, subtraction, mult
+--- rand18: Okay, so I need to reach exactly 156 using the numbers 4, 6, 25, and 100, each exactly once, with the operations +, -, ×, ÷, and I can't have an intermediate step of 150. Let me start by listing all possible combinations and see if any work.  /  / First, let me note that 156 is pretty close to 150, which is exactly half of 300. But since 150 is forbidden as an intermediate step, that complicates thing
+--- its last answer (first 300 chars): Let me try another approach. Since using 25×6 is forbidden (it gives 150 intermediate), what if we do 25× something else plus or minus something? /  / Wait, here's an idea: Use division to reduce one number and then combine with others. /  / How about: \((100 - (25 \div (6 - 4))) \times something\). Wait, l
+
+POST HOC (22:45, not pre-registered): token at which each knock-out's thinking first differs from the untouched run (same seed). 512 = never.
+   hubs18: median 9, quartiles 5-27, split within the first 20 tokens in 95 of 144, never split in 0
+   rand18: median 23, quartiles 6-36, split within the first 20 tokens in 69 of 144, never split in 0
+   per conversation, hubs18 splits earlier than rand18 in 46 of 72, later in 23

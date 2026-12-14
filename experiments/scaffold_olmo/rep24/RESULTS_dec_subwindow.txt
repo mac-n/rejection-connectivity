@@ -1,0 +1,8 @@
+SUB-WINDOWS of the 64-token DECISION recording (tokens counted from the window start; the value comes right after token 64).
+window           null95 lean  CONTROL ratio / split  POSITION ratio / split  LEAN ratio / split
+last 16 (49-64)       0.0164         2.02 / +0.73           1.41 / +0.47        1.18 / +0.24
+last 32 (33-64)       0.0115         1.95 / +0.68           1.48 / +0.49        1.11 / +0.21
+first 32 (1-32)       0.0118         1.25 / +0.34           1.55 / +0.54        1.05 / +0.24
+all 64                0.0094         1.70 / +0.59           1.52 / +0.54        1.10 / +0.24
+null(16) / null(64) = 1.74 (1/sqrt(length) would give 2.00). PREDICTION 1.3-1.9 -> RIGHT
+control ratio 16 -> 64: 2.02 -> 1.70; position ratio 16 -> 64: 1.41 -> 1.52. PREDICTION both higher at 64 -> WRONG

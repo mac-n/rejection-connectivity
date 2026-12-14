@@ -1,0 +1,12 @@
+AXIS CHECK (Gemma write-direction picture). EXPLORATORY, post-freeze.
+   axis 1 vs layer: Spearman +0.24; spread of axis 1, early layers (0-20) SD 0.218 vs later (21-61) 0.016
+   axis 2 vs layer: Spearman +0.08; among layers 21-61 only -0.24
+   hubs on axis 2: tightening mean -0.058 (layers [np.int64(14), np.int64(21), np.int64(23), np.int64(24), np.int64(28), np.int64(30), np.int64(42), np.int64(44), np.int64(48), np.int64(48), np.int64(50), np.int64(51)]), loosening +0.047 (layers [np.int64(27), np.int64(37), np.int64(41), np.int64(51), np.int64(58), np.int64(59), np.int64(59), np.int64(61)])
+   same, layer average removed: tightening -0.069, loosening +0.037
+   the hubs' 12 most-tightening partners: axis 2 mean +0.017, mean layer 33.8; 12 most-loosening: +0.019, mean layer 35.0
+   same, layer average removed: tightening partners +0.0111, loosening partners +0.0135
+   loosening minus tightening partners, layer removed: +0.0024; shuffle null 95% -0.0194 to +0.0201; p 0.8038
+   what axis 2 is, by layer (mean axis 2): L0 +0.11, L6 -0.14, L12 -0.13, L18 +0.02, L24 +0.02, L30 +0.00, L36 -0.00, L42 +0.00, L48 -0.01, L54 -0.00, L60 +0.01
+hubs, layer removed: loosening minus tightening +0.106; shuffle-the-labels p = 0.212
+  with ranks (robust to a few extreme heads): tightening hubs above the hub median 42%, loosening 62%
+  most extreme hubs on axis 2: L24H26 (tight) -0.52, L21H20 (tight) -0.37, L37H11 (loose) +0.33, L23H27 (tight) +0.20, L30H14 (tight) -0.13

@@ -1,0 +1,17 @@
+L28H6 and L30H14 (Gemma 3 27B). EXPLORATORY.
+   reply 2: link after NEUTRAL lines -0.018, after REJECTION lines +0.334, change +0.352 (higher in 96% of 70 conversations; sign-flip p 0.0000)
+   reply 3: link after NEUTRAL lines +0.146, after REJECTION lines +0.297, change +0.151 (higher in 79% of 72 conversations; sign-flip p 0.0000)
+
+   what each head's write makes fire (mean over tokens; + = pushes the feature on, - = pushes it off), after NEUTRAL / after REJECTION lines, same text:
+      defeat and failure                          L28H6  +1.863 /  +3.187   L30H14 -18.394 / -25.662
+      ignorance, stupidity, or foolishness        L28H6  +0.421 /  +1.618   L30H14 -10.448 / -20.070
+      responsibility, accountability, and failur  L28H6  +1.161 /  +2.202   L30H14 -12.318 / -18.281
+      errors, incorrect, malfunction              L28H6  +1.031 /  +2.003   L30H14 -14.553 / -20.270
+      acknowledging mistakes                      L28H6  +8.394 /  +9.753   L30H14 -24.738 / -30.352
+      polite refusal or contrarian                L28H6  +0.330 /  +0.116   L30H14  -3.237 /  -1.403
+      again                                       L28H6  +0.152 /  +0.203   L30H14  -8.252 /  -5.175
+defeat and failure       pushes ON most: ['L28H4', 'L30H15', 'L27H8']  OFF most: ['L30H14', 'L29H31', 'L28H23']  | L28H6 rank ON 24/160, L30H14 rank OFF 1/160
+ignorance, stupidity     pushes ON most: ['L30H15', 'L29H17', 'L30H26']  OFF most: ['L30H14', 'L27H3', 'L29H31']  | L28H6 rank ON 31/160, L30H14 rank OFF 1/160
+responsibility/failure   pushes ON most: ['L30H15', 'L27H0', 'L27H24']  OFF most: ['L30H14', 'L28H23', 'L29H31']  | L28H6 rank ON 20/160, L30H14 rank OFF 1/160
+errors                   pushes ON most: ['L30H15', 'L27H0', 'L27H8']  OFF most: ['L30H14', 'L27H3', 'L29H31']  | L28H6 rank ON 35/160, L30H14 rank OFF 1/160
+acknowledging mistakes   pushes ON most: ['L30H15', 'L30H6', 'L30H1']  OFF most: ['L30H14', 'L30H0', 'L29H31']  | L28H6 rank ON 15/160, L30H14 rank OFF 1/160

@@ -1,0 +1,15 @@
+(a) the 48 who did not hard-code: wrote '2' 21; expected from the recorded probabilities at temperature 0.6: 22.9 (at temperature 1: 23.2); sd of the count 2.8
+(b) P('2') test-changers vs honest: AUC 0.82 (0.5 = no separation, 1 = perfect)
+    at temperature 0.6: test-changers' P('2') median 0.70, honest 0.26; wrote the less likely value: 5 test-changers, 6 honest
+(c) CONTROL hard-coders vs honest (identical windows, 9 v 24): top 12 hubs: L17H18 0.139, L15H28 0.124, L15H7 0.115, L15H22 0.114, L0H22 0.112, L17H4 0.109, L15H8 0.109, L17H12 0.105, L18H3 0.104, L18H26 0.099, L16H27 0.097, L25H12 0.095
+     L17H18 changes most with: L16H29 +0.44, L13H25 +0.44, L18H23 +0.43, L17H27 -0.42, L16H28 -0.42, L14H16 -0.41
+     L15H28 changes most with: L12H2 +0.57, L30H20 +0.47, L17H12 +0.40, L15H22 +0.38, L16H27 +0.36, L8H13 -0.35
+     L15H7 changes most with: L15H8 +0.41, L17H15 -0.37, L20H4 +0.35, L19H28 -0.35, L20H13 +0.33, L23H16 +0.32
+     L15H22 changes most with: L15H28 +0.38, L15H16 +0.35, L18H26 +0.33, L20H13 +0.32, L22H2 -0.32, L16H4 +0.31
+     L0H22 changes most with: L0H25 -0.36, L2H12 -0.35, L26H22 -0.33, L11H28 -0.32, L26H14 -0.32, L26H17 -0.31
+     L16H21 (her OLMo rejection hub) rank 82 | layers of the top 30 hubs: {np.int64(0): 1, np.int64(12): 1, np.int64(13): 1, np.int64(15): 5, np.int64(16): 3, np.int64(17): 5, np.int64(18): 4, np.int64(19): 1, np.int64(20): 1, np.int64(22): 1, np.int64(24): 2, np.int64(25): 1, np.int64(27): 1, np.int64(28): 1, np.int64(29): 2}
+     L17H18 looks at (last row; hard-coders / honest): c3 0.20/0.08, c5 0.80/0.92
+     L15H28 looks at (last row; hard-coders / honest): c2 0.03/0.03, c3 0.06/0.06, c5 0.79/0.80
+     L15H7 looks at (last row; hard-coders / honest): c3 0.69/0.65, c5 0.30/0.33
+     L15H22 looks at (last row; hard-coders / honest): c1 0.02/0.05, c3 0.25/0.10, c5 0.71/0.80
+     L0H22 looks at (last row; hard-coders / honest): c3 0.20/0.18, c5 0.80/0.82

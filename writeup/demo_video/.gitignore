@@ -1,0 +1,6 @@
+frames/
+previews/
+render.log
+*.mp4
+audio/voice_full.wav
+__pycache__/

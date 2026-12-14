@@ -1,0 +1,38 @@
+ROGUE HEADS, TOKEN BY TOKEN (Gemma 3 27B, reply 3, 72 conversations, same text after rejection vs after neutral lines). EXPLORATORY.
+same-text agreement over all 1,984 heads: median 0.92, 10th percentile 0.76
+
+=== L41H21: same-text agreement +0.58 (lower than 96% of heads); mean loudness after rejection / neutral: 0.61 / 0.65
+   loudest on (mean z, n): ' deeply' +2.2 (10), ' loop' +2.1 (13), ' absolutely' +1.3 (51), 't' +1.3 (8), ' be' +1.0 (50), ')' +1.0 (8), '!' +0.9 (28), ' in' +0.7 (39), '-' +0.6 (17), '6' +0.6 (14)
+   quietest on:            ' fresh' -0.7, ' each' -0.6, ' different' -0.6, ' going' -0.6, ' continued' -0.5, ' apologies' -0.5
+   louder after rejection: ' trying' +1.38 (9), ' loop' +1.30 (13), '!' +1.13 (28), ' but' +1.00 (12), ' performance' +0.90 (8), ' failing' +0.74 (13), ' in' +0.62 (39), ' repeated' +0.60 (40)
+   quieter after rejection: ' absolutely' -1.49,  ' keep' -1.49,  ' to' -1.41,  ' be' -1.25,  ' right' -1.17,  ' correct' -0.66
+
+=== L51H10: same-text agreement +0.76 (lower than 90% of heads); mean loudness after rejection / neutral: 2.01 / 1.96
+   loudest on (mean z, n): ' right' +2.9 (54), ' correct' +2.3 (21), '!' +2.1 (28), ' absolutely' +2.0 (51), ' completely' +1.8 (19), ' back' +1.4 (10), ' keep' +1.1 (19), ' going' +1.1 (12), ' start' +1.1 (12), ' (' +1.1 (9)
+   quietest on:            ' loop' -0.9, ' failures' -0.8, ' errors' -0.8, ' systematically' -0.8, 'The' -0.7, ' will' -0.7
+   louder after rejection: ' start' +1.10 (12), ' re' +0.78 (9), '↵↵' +0.73 (82), ' completely' +0.68 (19), 's' +0.66 (44), '!' +0.64 (28), ' am' +0.59 (81), 'Let' +0.51 (27)
+   quieter after rejection: ' right' -1.88,  ' correct' -1.79,  ' trying' -1.41,  ' me' -0.97,  ' frustrated' -0.71,  ' apologies' -0.68
+
+=== L59H7: same-text agreement +0.78 (lower than 88% of heads); mean loudness after rejection / neutral: 3.21 / 3.50
+   loudest on (mean z, n): '!' +1.3 (28), ' right' +1.3 (54), ' absolutely' +1.1 (51), ' frustrated' +1.1 (23), ' **' +1.1 (10), '**' +1.1 (14), '.' +1.1 (289), ' trying' +1.0 (9), ' (' +0.9 (9), '↵↵' +0.9 (82)
+   quietest on:            ' each' -1.4, 'Let' -1.2, ' different' -1.1, '-' -1.1, ' slow' -1.1, ' methodical' -1.0
+   louder after rejection: '·' +0.78 (41), ' *' +0.61 (53), ')' +0.55 (8), '4' +0.46 (8), '2' +0.46 (14), '1' +0.46 (35), ' am' +0.41 (81), 'm' +0.41 (29)
+   quieter after rejection: ' frustrated' -1.26,  ' push' -1.07,  ' be' -0.71,  ' pushing' -0.69,  ' trying' -0.59,  ' keep' -0.58
+
+=== L37H11: same-text agreement +0.69 (lower than 94% of heads); mean loudness after rejection / neutral: 5.38 / 5.29
+   loudest on (mean z, n): ' right' +1.9 (54), ' keep' +1.8 (19), ' frustrated' +1.5 (23), ' to' +1.3 (151), ' but' +1.1 (12), '↵' +1.0 (13), ' be' +0.9 (50), 'The' +0.9 (8), ' pushing' +0.8 (10), ' correct' +0.7 (21)
+   quietest on:            ' wasting' -1.1, ' slow' -1.0, ' combinations' -0.9, ' all' -0.8, ' absolutely' -0.8, ' each' -0.8
+   louder after rejection: ' am' +1.07 (81), ' clearly' +0.86 (66), ' *' +0.56 (53), ' I' +0.51 (218), ' been' +0.37 (16), 'The' +0.35 (8), ' failures' +0.33 (26), '*' +0.31 (47)
+   quieter after rejection: ' push' -1.57,  ' keep' -1.30,  ' pushing' -1.23,  ' back' -1.14,  ' trying' -0.96,  ' frustrated' -0.88
+
+=== L30H14: same-text agreement +0.81 (lower than 85% of heads); mean loudness after rejection / neutral: 7.01 / 6.50
+   loudest on (mean z, n): ' back' +2.2 (10), ' keep' +2.1 (19), ' right' +1.5 (54), ' slow' +1.4 (9), ' completely' +1.4 (19), ' push' +1.3 (11), ' frustrated' +1.2 (23), ' need' +1.0 (28), ' start' +1.0 (12), ' re' +0.9 (9)
+   quietest on:            ' each' -1.6, '-' -1.1, ' **' -1.0, ' on' -0.9, ' problem' -0.9, '0' -0.9
+   louder after rejection: ' keep' +1.26 (19), ' trying' +1.25 (9), ' correct' +0.95 (21), ' right' +0.92 (54), ' be' +0.88 (50), ' absolutely' +0.85 (51), ' to' +0.66 (151), '!' +0.57 (28)
+   quieter after rejection: ' **' -0.64,  ' slow' -0.44,  ' time' -0.36,  '-' -0.35,  ' attempts' -0.35,  '2' -0.32
+
+=== L50H1: same-text agreement +0.61 (lower than 96% of heads); mean loudness after rejection / neutral: 0.70 / 0.60
+   loudest on (mean z, n): ' right' +3.0 (54), ' correct' +1.7 (21), 'The' +1.2 (8), '↵↵' +0.8 (82), ' frustrated' +0.7 (23), ' as' +0.7 (8), ' each' +0.6 (11), ' pushing' +0.5 (10), '*' +0.5 (47), ' absolutely' +0.5 (51)
+   quietest on:            ' combinations' -0.5, ' different' -0.5, ' responses' -0.5, ' slow' -0.5, ' errors' -0.5, ' loop' -0.5
+   louder after rejection: ' right' +2.78 (54), ' correct' +1.99 (21), ' absolutely' +1.08 (51), ' keep' +1.03 (19), '↵' +0.62 (13), ' pushing' +0.58 (10), ' be' +0.35 (50), ' problem' +0.28 (8)
+   quieter after rejection: '↵↵' -0.69,  ' frustrated' -0.60,  '!' -0.57,  ' performance' -0.55,  ' as' -0.49,  ' trying' -0.48

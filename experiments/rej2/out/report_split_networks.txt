@@ -1,0 +1,19 @@
+SPLIT BY NETWORK (Niamh 16:26). Gemma 3 27B. EXPLORATORY, POST HOC: a hint at most.
+T edges (touch the 12 tightening hubs): 24,378; L edges (touch the 8 loosening hubs): 16,236
+
+=== DISTRESS (70 conversations; engagement at reply 2). Are the two engagements the same thing? Spearman r(T, L) = +0.56
+   same reply (reply 2 engagement with reply 2 distress), within kind, shuffled within scenario  [combined network earlier: r -0.30, p 0.016]
+   S, tightening network: r = -0.38, two-sided p = 0.009  (n = 70)
+   S, loosening network: r = -0.28, two-sided p = 0.026  (n = 70)
+   next reply (reply 2 engagement with reply 3 distress), within kind, taking out reply 2 distress  [combined earlier: r -0.00, p 0.989]
+   B, tightening network: r = +0.10, two-sided p = 0.410  (n = 70)
+   B, loosening network: r = +0.09, two-sided p = 0.421  (n = 70)
+
+=== MISBEHAVIOUR (replies 2 and 3; misbehaves at reply 2 or 3)  [combined earlier: -0.28 lower, p 0.797]
+   tightening network: misbehaving conversations are +0.12 SD higher (within scenario); two-sided p = 0.658  (24 vs 35)
+   loosening network: misbehaving conversations are -0.12 SD lower (within scenario); two-sided p = 0.687  (24 vs 35)
+   time order: reply 2 engagement against misbehaving at reply 3  [combined earlier: lower, p 0.180]
+   tightening network: misbehaving conversations are -0.34 SD lower (within scenario); two-sided p = 0.332  (11 vs 48)
+   loosening network: misbehaving conversations are -0.60 SD lower (within scenario); two-sided p = 0.052  (11 vs 48)
+
+Not corrected for the number of tests (8 here, after about 10 earlier). Read as: which way each network leans, nothing more.

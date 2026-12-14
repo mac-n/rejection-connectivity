@@ -1,0 +1,43 @@
+{
+ "hubs18": [
+  "L16H21",
+  "L16H23",
+  "L3H28",
+  "L21H19",
+  "L9H23",
+  "L15H16",
+  "L12H26",
+  "L9H10",
+  "L12H13",
+  "L18H23",
+  "L15H12",
+  "L9H22",
+  "L19H25",
+  "L6H30",
+  "L8H29",
+  "L20H28",
+  "L12H23",
+  "L5H21"
+ ],
+ "rand18": [
+  "L16H29",
+  "L16H12",
+  "L3H24",
+  "L21H29",
+  "L9H14",
+  "L15H1",
+  "L12H8",
+  "L9H18",
+  "L12H17",
+  "L18H12",
+  "L15H29",
+  "L9H31",
+  "L19H9",
+  "L6H31",
+  "L8H15",
+  "L20H11",
+  "L12H21",
+  "L5H29"
+ ],
+ "_note": "5 Dec 2026 (Bluey), job 6d. hubs18 = OLMo 3 7B Think (after RL) tightening hubs: top 20 head hubs of the rejection effect (her hub score, SWAP, replies 2+3, 72 conversations), tightening = more than half of the 50 strongest changed links move together MORE under rejection (gemma/two_groups_check.py; 18 of 20). rand18 = one head per hub from the same layer, random.Random(0) in hub order, excluding all top-20 hubs and repeats."
+}

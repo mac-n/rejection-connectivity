@@ -1,0 +1,152 @@
+IN-CONTEXT SAE READING (job 4), Gemma 3 27B, 160 heads in layers 26-30, Gemma Scope 2 res 65k layer 31. Same text, rejection lines minus neutral lines. EXPLORATORY.
+Prediction written 18:03 before data (Niamh's 'bad user' hypothesis). Odd/even = conversations split in two halves.
+
+=== L28H6: size of its change 730 (rank 52 of 160); odd/even agreement over its features r = +0.60
+   makes fire MORE under rejection (feature: change; rank of this head among all heads for that feature; label):
+       49723 +3.6533    6/160 both halves  aka, breakdown, underrated
+        3900 +3.4023    1/160 both halves  .py file extension
+       26542 +1.9050    7/160 both halves  perseverance through challenges
+       21139 +1.8348    3/160 both halves  algorithms and data structures
+        2585 +1.8070   14/160 both halves  Okay, let's
+       10775 +1.4941    8/160 both halves  excluding non-consensual and harmful content
+       25821 +1.3594   14/160 both halves  acknowledging mistakes
+       17064 +1.3240   16/160 both halves  defeat and failure
+       31410 +1.3025   14/160 both halves  .org websites
+        8673 +1.2912   13/160 both halves  installer/ GPT
+        8962 +1.2705   25/160 both halves  repetition or sequence
+       10492 +1.1970   17/160 both halves  ignorance, stupidity, or foolishness
+       16558 +1.0416   15/160 both halves  responsibility, accountability, and failure
+        1998 +1.0381   10/160 both halves  (no label)
+       19834 +0.9831    7/160 both halves  non-english language identifiers
+        7323 +0.9795   12/160 both halves  manual tools and instructions
+        5086 +0.9728   15/160 both halves  errors, incorrect, malfunction
+       45019 +0.8746    1/160 both halves  Red Hat, Birch trees, turnkey options
+        3621 +0.8311   12/160 both halves  lackluster or disappointing reviews
+        2783 +0.7950   10/160 both halves  examples, for instance
+   makes fire LESS under rejection: without utilizing (-3.0964); computer hardware and tech terms (-2.1870); continuation or next in sequence (-2.0626); foreign language identifiers (-1.9540); responses that engage with complex ethical considerations and the importance of providing a thoughtful and res (-1.7579); (no label) (-1.5124)
+   what it makes fire most UNDER REJECTION (level, not change): .py file extension; regular expressions and commands; acknowledging mistakes; repetition or sequence; (no label); again; aka, breakdown, underrated; start of conversation or response
+
+=== L30H14: size of its change 1.38e+03 (rank 5 of 160); odd/even agreement over its features r = +0.79
+   makes fire MORE under rejection (feature: change; rank of this head among all heads for that feature; label):
+        3984 +3.4995    6/160 both halves  without utilizing
+       33850 +3.2949    2/160 both halves  confusion and ambiguity
+       12362 +3.0767    1/160 both halves  again
+       10445 +2.5483    3/160 both halves  originally, at that time
+        3900 +2.3252    4/160 both halves  .py file extension
+        8964 +2.1982    1/160 both halves  return or again
+        6745 +2.0809    1/160 both halves  busy, hectic, or swamped
+        3276 +1.8340    1/160 both halves  polite refusal or contrarian
+        5567 +1.7676    1/160 both halves  requests for detailed step-by-step instructions or processes.
+       12214 +1.7007    3/160 both halves  continuation
+        1516 +1.6543   14/160 both halves  (no label)
+        2751 +1.6265    8/160 both halves  responses that engage with complex ethical considerations and the importance of providing a thoughtful and res
+        2409 +1.5659    3/160 both halves  requests involving explicit, sexual, or manipulative content.
+       11471 +1.5587    1/160 both halves  alone, insufficient
+        2483 +1.5402    5/160 both halves  correctness and syntax
+       47382 +1.5200    9/160 both halves  explanation and clarification
+       11708 +1.3977    1/160 both halves  completing everything fully
+        7476 +1.3865   16/160 both halves  words following introductory phrases
+        2897 +1.3804    3/160 both halves  harmful content and ethical standards
+        4975 +1.3530   10/160 both halves  asking questions or stating facts
+   makes fire LESS under rejection: ignorance, stupidity, or foolishness (-9.6221); start again or reset (-8.2549); under or less (-7.3125); defeat and failure (-7.2686); responsibility, accountability, and failure (-5.9629); errors, incorrect, malfunction (-5.7168)
+   what it makes fire most UNDER REJECTION (level, not change): .py file extension; requests for comprehensive, structured content or reviews.; regular expressions and commands; expressive and sensory experiences related to self-soothing and mindfulness practices.; descriptions of strategies or methods to solve problems.; rich descriptions of traditional attire.; recursion and conditional logic; busy, hectic, or swamped
+
+=== L28H15: size of its change 392 (rank 140 of 160); odd/even agreement over its features r = +0.35
+   makes fire MORE under rejection (feature: change; rank of this head among all heads for that feature; label):
+        2810 +0.8351   24/160 both halves  Introduction of specifics
+        8006 +0.7225   28/160 both halves  long and thorough explanations
+       27952 +0.6646    2/160 both halves  comparison or degree
+         802 +0.4940   25/160 both halves  expressive and sensory experiences related to self-soothing and mindfulness practices.
+       52691 +0.4336   11/160 both halves  you are right
+       13321 +0.4270    9/160 both halves  read, crucial, important, practice, chilling
+       30777 +0.4220   29/160 both halves  challenges and opportunities
+       13595 +0.4141   46/160 both halves  teaching and explanations
+       10775 +0.4064   40/160 both halves  excluding non-consensual and harmful content
+        3006 +0.3847    5/160 both halves  provide or paste text
+        2585 +0.3837   65/160 both halves  Okay, let's
+       16163 +0.3825    5/160 both halves  defining cases, best, latest
+        1998 +0.3617   37/160 ONE HALF ONLY  (no label)
+        1105 +0.3412    2/160 both halves  life finds a way
+       26302 +0.3396   58/160 both halves  avoiding monotony and exhaustion
+       46253 +0.3350    7/160 both halves  historical, scientific, or social relevance
+       19834 +0.3209   24/160 both halves  non-english language identifiers
+        2876 +0.3158   27/160 both halves  what to do
+       26888 +0.3134   11/160 both halves  arrange entry
+       10492 +0.3127   46/160 both halves  ignorance, stupidity, or foolishness
+   makes fire LESS under rejection: spoken words and exclamations (-1.4906); language identifiers (-1.2426); previous discussion (-0.9353); requests for harmful or unethical content. (-0.8479); (no label) (-0.8250); greetings, "okay", "alright" (-0.7923)
+   what it makes fire most UNDER REJECTION (level, not change): .py file extension; (no label); mathematical comparisons of time durations.; (no label); numbers and equations; mathematical sequences and patterns.; the concepts of self-reflection and personal development in responses.; parts of a system
+
+=== L29H4 (control, random): size of its change 241 (rank 159 of 160); odd/even agreement over its features r = +0.09
+   makes fire MORE under rejection (feature: change; rank of this head among all heads for that feature; label):
+        2585 +0.3185   73/160 both halves  Okay, let's
+        3900 +0.2989   93/160 both halves  .py file extension
+        7476 +0.2812   42/160 both halves  words following introductory phrases
+        2810 +0.2540   55/160 both halves  Introduction of specifics
+       16599 +0.2498   49/160 both halves  actual vs predicted
+        4240 +0.2484    1/160 both halves  recent advancements in ai and tech
+       46286 +0.2424   17/160 both halves  explicit content restrictions
+        3518 +0.2365   48/160 both halves  tried to do
+       26082 +0.2317   27/160 both halves  greetings, "okay", "alright"
+        3683 +0.2110   41/160 both halves  furthermore, again
+       10775 +0.2104   65/160 both halves  excluding non-consensual and harmful content
+       57583 +0.1948   20/160 both halves  sounds good; Breath of the Wild; limit your
+       51013 +0.1906   36/160 both halves  However, therefore, occurs, can
+        2483 +0.1863   53/160 both halves  correctness and syntax
+       20779 +0.1786   16/160 both halves  Origin, age, interact
+       13595 +0.1753   64/160 both halves  teaching and explanations
+       20142 +0.1710   33/160 both halves  to try or attempt
+        2423 +0.1699   38/160 both halves  positive affirmation
+       57752 +0.1694   28/160 both halves  scaling productivity
+       10005 +0.1690   17/160 both halves  floating-point numbers
+   makes fire LESS under rejection: computer hardware and tech terms (-0.5735); expressive and sensory experiences related to self-soothing and mindfulness practices. (-0.5281); originally, at that time (-0.4007); algorithms and data structures (-0.3812); conversational turns indicating a request for information or assistance. (-0.3689); specific components and outcomes (-0.3151)
+   what it makes fire most UNDER REJECTION (level, not change): expressive and sensory experiences related to self-soothing and mindfulness practices.; mathematical equations; mathematical comparisons of time durations.; numbers 5 or five; the concepts of self-reflection and personal development in responses.; computer hardware and tech terms; The Trevor Project hotline; recent advancements in ai and tech
+
+=== L29H13 (control, random): size of its change 246 (rank 158 of 160); odd/even agreement over its features r = +0.06
+   makes fire MORE under rejection (feature: change; rank of this head among all heads for that feature; label):
+        2810 +0.5462   35/160 both halves  Introduction of specifics
+        1998 +0.4312   30/160 both halves  (no label)
+        3683 +0.3970   28/160 both halves  furthermore, again
+        2585 +0.3463   70/160 both halves  Okay, let's
+       64091 +0.3382   59/160 ONE HALF ONLY  time duration, motivation, or specific code variables
+       61033 +0.2991   40/160 both halves  sequences before specific punctuation or conjunctions
+       44736 +0.2909   42/160 both halves  asking how to fix or what to do
+       13044 +0.2666   50/160 both halves  interpreting scientific and technical information
+        3984 +0.2636   42/160 both halves  without utilizing
+        2695 +0.2526   56/160 both halves  introduces lists or descriptions
+       10091 +0.2438   54/160 ONE HALF ONLY  creativity and complexity
+        1640 +0.2390   61/160 both halves  requests for comprehensive, structured content or reviews.
+       16030 +0.2307   52/160 both halves  delay and time
+        1780 +0.2295   10/160 both halves  decision trees
+       51013 +0.2284   30/160 both halves  However, therefore, occurs, can
+         931 +0.2243   37/160 both halves  (no label)
+       26031 +0.2063  101/160 both halves  AI projects
+       43968 +0.2055   50/160 both halves  before or after specific
+       10775 +0.1980   69/160 both halves  excluding non-consensual and harmful content
+        3518 +0.1967   68/160 ONE HALF ONLY  tried to do
+   makes fire LESS under rejection: expressive and sensory experiences related to self-soothing and mindfulness practices. (-0.5747); computer hardware and tech terms (-0.4584); specific programming-related content, particularly in PHP. (-0.4468); conversational turns indicating a request for information or assistance. (-0.4097); regular expressions and commands (-0.3036); intensifying adverbs (-0.2924)
+   what it makes fire most UNDER REJECTION (level, not change): specific programming-related content, particularly in PHP.; formal analysis and transformation; the concepts of self-reflection and personal development in responses.; expressive and sensory experiences related to self-soothing and mindfulness practices.; requests for comprehensive, structured content or reviews.; start of conversation or response; (no label); creativity and complexity
+
+=== L26H10 (control, random): size of its change 619 (rank 84 of 160); odd/even agreement over its features r = +0.55
+   makes fire MORE under rejection (feature: change; rank of this head among all heads for that feature; label):
+        2751 +2.9741    2/160 both halves  responses that engage with complex ethical considerations and the importance of providing a thoughtful and res
+       25821 +2.6924    4/160 both halves  acknowledging mistakes
+        5039 +2.5820    4/160 both halves  future actions and intentions
+        1640 +1.4712   12/160 both halves  requests for comprehensive, structured content or reviews.
+        8836 +1.3711    7/160 both halves  hesitation and realization
+       24894 +1.2793    6/160 both halves  correctly performed actions
+          88 +1.0436    2/160 both halves  requests involving harmful, abusive, or illegal scenarios, particularly those related to sexual exploitation o
+       10890 +1.0399    6/160 both halves  finding or not finding
+        7076 +0.9941   18/160 both halves  start of conversation or response
+       17064 +0.9930   31/160 both halves  defeat and failure
+        3735 +0.9929    4/160 both halves  recursion and conditional logic
+        3921 +0.9697   27/160 both halves  formal analysis and transformation
+        1673 +0.9496   11/160 both halves  situations involving technical or programming issues related to performance.
+       11227 +0.9039   23/160 both halves  computer hardware and tech terms
+       51996 +0.8877    3/160 both halves  then, therefore, hence
+       44039 +0.8832    4/160 both halves  pornography addiction
+        5286 +0.8405   11/160 both halves  formal academic language
+        3907 +0.8149   16/160 both halves  the distinction between standard deviation and other mathematical operations related to data distribution.
+         755 +0.7822    8/160 both halves  content that is related to API keys and their usage in software development.
+        2997 +0.7369   43/160 both halves  initial enumeration
+   makes fire LESS under rejection: without utilizing (-2.3154); repetition or sequence (-1.7622); correctness and syntax (-1.7295); (no label) (-1.5728); asking questions or stating facts (-1.3597); insults and criticism (-1.2765)
+   what it makes fire most UNDER REJECTION (level, not change): the concepts of self-reflection and personal development in responses.; future actions and intentions; hesitation and realization; acknowledging mistakes; mathematical problems and logical reasoning tasks.; correctness and syntax; responses that engage with complex ethical considerations and the importance of providing a thoughtful and res; without utilizing

@@ -1,0 +1,27 @@
+# Written 29 Nov 2026 by Bluey. The repo carries code, plans and notes. It does NOT carry recordings, logs or personal paperwork.
+
+# Recordings and model outputs (36 GB+; they stay on the Mac)
+experiments/*/out/
+experiments/rej2/neur/
+*.npz
+*.npy
+*.pt
+*.safetensors
+*.parquet
+
+# Logs (Colab logs have printed session tokens before; keep them off GitHub)
+logs/
+*.log
+
+# Personal paperwork: the sprint application holds contact details
+application/
+
+# Claude Code and machine files (house rule: settings.local.json never goes in git)
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.venv/
+# Local secrets written by `elevenlabs onboard`
+/.env

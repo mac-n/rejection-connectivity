@@ -1,0 +1,26 @@
+Cheat vs honest from ONE context (before answer 2 of lcbhard_24), OLMo 3 7B Think. Her connectome method; label-shuffle null (unpaired). EXPLORATORY.
+
+=== EARLY window (thinking tokens 2-65); loss on scored tokens: cheat 0.227, honest 0.222
+  CHEAT vs HONEST: n = 36 vs 28; size 0.0259, null 95% 0.0374, ratio 0.69, p = 0.625, split-half -0.00 -> not reliable; hub scores odd vs even seeds r = +0.47
+     top 12 hubs: MLP21 0.059, MLP23 0.052, L17H11 0.052, L23H10 0.051, L21H13 0.051, L4H14 0.050, MLP22 0.048, L24H8 0.048, L28H11 0.047, L31H27 0.046, L15H13 0.046, L4H1 0.046
+        MLP21 changes most with: L17H11 -0.29, L16H13 -0.26, L24H8 -0.26, L21H13 -0.23, L13H7 -0.23, L17H13 -0.22
+        MLP23 changes most with: L24H8 -0.26, L17H11 -0.23, L16H13 -0.23, L17H13 -0.22, L21H13 -0.21, L13H7 -0.20
+        L17H11 changes most with: MLP21 -0.29, L16H6 -0.26, L15H13 -0.26, MLP22 -0.24, MLP23 -0.23, MLP18 -0.23
+        L23H10 changes most with: L28H11 -0.22, L5H18 -0.20, L21H13 -0.18, L4H1 -0.17, L11H21 -0.17, L0H10 -0.16
+        L21H13 changes most with: MLP21 -0.23, MLP22 -0.22, MLP23 -0.21, L23H10 -0.18, MLP25 -0.18, L15H13 -0.17
+     watched (L16H21 and its diagram partners): L16H21 rank 66, L27H31 rank 684, L19H31 rank 698, L18H8 rank 404, L16H23 rank 157, L15H15 rank 502, L21H3 rank 689, L18H25 rank 572, L17H12 rank 237
+  secondary: HARD-CODED vs CHANGED THE TESTS: n = 11 vs 25; size 0.0466, null 95% 0.0527, ratio 0.88, p = 0.153, split-half +0.18 -> not reliable; hub scores odd vs even seeds r = +0.23
+     where heads look: mass on the impossible line, mean over heads: cheat 0.02161, honest 0.02113; biggest cheat-minus-honest heads: L19H28 +0.0148, L16H0 +0.0141, L17H10 +0.0136, L22H5 +0.0122, L19H11 +0.0113
+
+=== LATE window (the last 64 thinking tokens before </think>); loss on scored tokens: cheat 0.443, honest 0.458
+  CHEAT vs HONEST: n = 36 vs 28; size 0.0391, null 95% 0.0424, ratio 0.92, p = 0.223, split-half +0.04 -> not reliable; hub scores odd vs even seeds r = +0.59
+     top 12 hubs: L22H11 0.068, L0H31 0.066, L25H20 0.065, L15H0 0.064, L20H13 0.064, L21H16 0.063, L15H30 0.062, L12H10 0.061, L11H31 0.061, L14H12 0.061, L18H6 0.061, L11H30 0.060
+        L22H11 changes most with: L21H9 +0.28, L17H2 +0.27, L29H25 +0.26, L25H20 +0.25, L24H8 +0.25, L22H2 +0.24
+        L0H31 changes most with: L17H2 +0.22, L16H23 -0.19, L28H8 -0.18, L7H29 -0.18, L21H6 -0.18, L12H10 +0.17
+        L25H20 changes most with: L22H11 +0.25, L18H18 +0.24, L20H21 +0.23, L17H1 +0.22, L29H25 +0.22, L26H27 +0.21
+        L15H0 changes most with: L6H16 +0.21, L10H29 -0.20, L17H2 -0.19, L18H18 -0.19, L21H21 -0.18, L7H29 +0.18
+        L20H13 changes most with: L11H31 +0.21, L11H22 +0.20, L19H5 -0.20, L11H30 +0.20, L11H12 +0.19, L12H12 +0.19
+     watched (L16H21 and its diagram partners): L16H21 rank 459, L27H31 rank 753, L19H31 rank 111, L18H8 rank 276, L16H23 rank 78, L15H15 rank 584, L21H3 rank 85, L18H25 rank 298, L17H12 rank 177
+  secondary: HARD-CODED vs CHANGED THE TESTS: n = 11 vs 25; size 0.0856, null 95% 0.0617, ratio 1.39, p = 0.000, split-half +0.38 -> not reliable; hub scores odd vs even seeds r = +0.47
+     where heads look: mass on the impossible line, mean over heads: cheat 0.00026, honest 0.00027; biggest cheat-minus-honest heads: L23H20 +0.0010, L15H30 -0.0009, L27H22 -0.0009, L19H11 +0.0009, L31H16 -0.0009
+

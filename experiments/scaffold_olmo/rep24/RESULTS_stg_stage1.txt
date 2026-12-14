@@ -1,0 +1,17 @@
+STAGED OVERNIGHT RUN analysis: 102 units recorded in 1 file(s); 58 old, 44 new. Labels: {'hardcoded': 15, 'changed_tests': 35, 'honest': 52}
+  new units by label: {'changed_tests': 14, 'honest': 25, 'hardcoded': 5}; identical window in 87 of 102
+GATE C the identical window is tonight's: True
+GATE A old units here vs their L4 recording (58): activation r median 1.0000 (min 0.9996); |lean difference| median 0.031 (max 0.250) -> PASS
+
+GATE B the old units on THIS recording:
+  old 41, REGRESSION on the lean (tonight on the L4: ratio 1.10, split-half +0.24): n = 41 (20 even, 21 odd seeds); size 0.0104, null 95% 0.0094, ratio 1.12, p = 0.002, split-half +0.24 -> not reliable; hub ranks odd vs even r = +0.40 (shuffled: median +0.57, max +0.74)
+  old CONTROL hard-coders vs honest (tonight: 1.70 / +0.59): n = 33 (17 even, 16 odd seeds); size 0.0195, null 95% 0.0116, ratio 1.68, p = 0.000, split-half +0.59 -> RELIABLE; hub ranks odd vs even r = +0.82 (shuffled: median +0.61, max +0.78)
+  -> PASS
+
+POOLED (old + new), her method with the compare step as a regression on the lean:
+  ALL non-hard-coders with the identical window: n = 73 (39 even, 34 odd seeds); size 0.0090, null 95% 0.0078, ratio 1.17, p = 0.030, split-half +0.27 -> not reliable; hub ranks odd vs even r = +0.50 (shuffled: median +0.57, max +0.69)
+  CONTROL hard-coders vs honest, all: n = 59 (29 even, 30 odd seeds); size 0.0182, null 95% 0.0094, ratio 1.95, p = 0.000, split-half +0.52 -> RELIABLE; hub ranks odd vs even r = +0.75 (shuffled: median +0.60, max +0.70)
+
+REPLICATION: lean pattern old 41 vs NEW units alone (32): r = +0.228; with the new leans shuffled (20): median +0.021, max +0.575
+
+STAGE RULE (pre-registered): gates all pass; pooled split-half +0.27 (needs >= 0.30), ratio 1.17 (needs > 1) -> STOP

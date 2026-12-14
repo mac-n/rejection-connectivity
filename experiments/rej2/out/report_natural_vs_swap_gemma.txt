@@ -1,0 +1,30 @@
+NATURAL vs SWAP, gemma (2046 nodes). Replies 2 and 3 averaged. EXPLORATORY.
+   SWAP (same text, rejection vs neutral lines): n = 70; size 0.0284, null 0.0103, ratio 2.76, split-half +0.86 -> RELIABLE
+   NATURAL (rejection vs neutral conversations, each reply where written): n = 57; size 0.0494, null 0.0257, ratio 1.92, split-half +0.75 -> RELIABLE
+   FLOOR (first replies of the two runs, before any follow-up line): n = 66; size 0.0137, null 0.0181, ratio 0.76, split-half -0.34 -> not reliable
+   size (RMS of the mean change): swap 0.0284, natural 0.0494, floor 0.0137
+   do they point the same way? r across all edges: swap-natural +0.51; swap-floor +0.01; natural-floor -0.01
+   hub scores (heads only), Spearman: swap-natural +0.58; swap-floor +0.27; natural odd-even halves +0.82
+   top 20 swap hubs also in the natural top 20: 5; in the natural top 100: 12 (chance: about 1 and 1 to 2 of 20)
+   swap top 20 -> natural rank, and whether the head's natural links tighten (share of its 50 strongest natural changes that go up; swap share in brackets):
+      # 1 L30H14  natural rank    94   natural tighten  62%  (swap  96%)   link agreement r +0.78
+      # 2 L50H1   natural rank    54   natural tighten  86%  (swap  84%)   link agreement r +0.93
+      # 3 L51H10  natural rank   958   natural tighten  40%  (swap  32%)   link agreement r +0.76
+      # 4 L28H27  natural rank     3   natural tighten  86%  (swap  94%)   link agreement r +0.85
+      # 5 L41H21  natural rank   140   natural tighten  22%  (swap  12%)   link agreement r +0.89
+      # 6 L59H7   natural rank   320   natural tighten  26%  (swap  22%)   link agreement r +0.84
+      # 7 L44H13  natural rank   108   natural tighten  84%  (swap  60%)   link agreement r +0.83
+      # 8 L48H14  natural rank    93   natural tighten  82%  (swap  56%)   link agreement r +0.86
+      # 9 L59H9   natural rank  1062   natural tighten  36%  (swap   8%)   link agreement r +0.77
+      #10 L51H23  natural rank    15   natural tighten  94%  (swap  96%)   link agreement r +0.93
+      #11 L37H11  natural rank   701   natural tighten  26%  (swap  22%)   link agreement r +0.70
+      #12 L14H25  natural rank   397   natural tighten 100%  (swap 100%)   link agreement r +0.83
+      #13 L24H26  natural rank    71   natural tighten  78%  (swap  86%)   link agreement r +0.82
+      #14 L48H17  natural rank    59   natural tighten  76%  (swap  76%)   link agreement r +0.88
+      #15 L21H20  natural rank    11   natural tighten  68%  (swap  90%)   link agreement r +0.82
+      #16 L58H14  natural rank   190   natural tighten  40%  (swap  22%)   link agreement r +0.69
+      #17 L23H27  natural rank    14   natural tighten  82%  (swap  90%)   link agreement r +0.90
+      #18 L27H22  natural rank     5   natural tighten  30%  (swap  14%)   link agreement r +0.84
+      #19 L61H31  natural rank    31   natural tighten  32%  (swap  10%)   link agreement r +0.84
+      #20 L42H12  natural rank    47   natural tighten  70%  (swap  86%)   link agreement r +0.82
+   natural top 10: L55H11 (swap rank 638), L24H8 (swap rank 28), L28H27 (swap rank 4), L41H8 (swap rank 356), L27H22 (swap rank 18), L30H23 (swap rank 60), L26H0 (swap rank 23), L13H24 (swap rank 1382), L4H14 (swap rank 325), L27H4 (swap rank 59)

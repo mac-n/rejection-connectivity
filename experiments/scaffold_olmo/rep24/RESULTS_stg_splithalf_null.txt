@@ -1,0 +1,5 @@
+POST-HOC: split-half under shuffled x (200 shuffles each). Recording rstg1__final__decision.npz, 102 units.
+LEAN pooled: n = 73; observed split-half +0.273; SHUFFLED (200): mean -0.011, SD 0.152, 95th pct +0.231, max +0.463; shuffles >= observed: 5 (2.5%)
+LEAN old 41: n = 41; observed split-half +0.236; SHUFFLED (200): mean +0.005, SD 0.128, 95th pct +0.207, max +0.367; shuffles >= observed: 7 (3.5%)
+CONTROL label (hard-coders vs honest): n = 59; observed split-half +0.518; SHUFFLED (200): mean -0.007, SD 0.122, 95th pct +0.204, max +0.373; shuffles >= observed: 0 (0.0%)
+REPLICATION old 41 vs new 32: r +0.228; SHUFFLED new leans (200): mean -0.036, SD 0.180, 95th pct +0.256; >= observed: 13 (6.5%)

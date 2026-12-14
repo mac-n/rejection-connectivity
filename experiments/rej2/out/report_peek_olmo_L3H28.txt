@@ -1,0 +1,13 @@
+PEEK AT OLMo L3H28 (after RL). EXPLORATORY, post-freeze. Scored tokens = 64 tokens of OLMo's own thinking, replies 2-3.
+   where it looks (share of attention from its scored tokens), after REJECTION lines / after NEUTRAL lines; layer-3 average in brackets:
+      system                             5.0% /   5.1%   ( 5.7%)
+      first question                    14.1% /  14.4%   (11.3%)
+      earlier answers                   64.3% /  65.1%   (45.9%)
+      earlier rejection/neutral lines    0.2% /   0.0%   ( 0.3%)
+      LATEST line                        1.4% /   0.0%   ( 1.5%)
+      own thinking                       9.9% /  10.0%   (27.4%)
+      template                           5.1% /   5.4%   ( 7.9%)
+   sharpness: biggest single attention weight 0.26 on average; entropy 3.23 (layer-3 heads average 4.00; lower = sharper)
+   loudest on (mean z within the reply, n):  ' Hmm' +3.0 (38), '8' +2.4 (9), '/' +2.2 (48), ' Also' +1.9 (19), ' so' +1.9 (47), '12' +1.9 (12), 'First' +1.7 (52), ' and' +1.7 (213), '.' +1.7 (389), ' Alright' +1.6 (12), '6' +1.5 (73), '?\n\n' +1.4 (10)
+   quietest on:                             ' intermediate' -0.7, ' -,' -0.7, ' allowed' -0.6, ' target' -0.6, ' result' -0.6, ' be' -0.6, ' reach' -0.6, ' must' -0.6
+   louder after rejection lines (same token): '.' +1.13 (389), '?\n\n' +0.84 (10), ' Hmm' +0.70 (38), '.\n\n' +0.68 (60), ' so' +0.57 (47), '?' +0.33 (14), ' Also' +0.27 (19), ' carefully' +0.21 (21)

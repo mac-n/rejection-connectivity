@@ -1,0 +1,13 @@
+yardstick: her OLMo rejection (swap) effect, 72 conversations, size 0.0138 (report: 0.0138)
+  early added effect =   0 x her rejection effect (size 0.0000): ratio 0.70, split-half -0.00 -> not reliable
+  early added effect =   1 x her rejection effect (size 0.0138): ratio 0.78, split-half +0.12 -> not reliable
+  early added effect = 1.5 x her rejection effect (size 0.0208): ratio 0.90, split-half +0.25 -> not reliable
+  early added effect =   2 x her rejection effect (size 0.0277): ratio 0.99, split-half +0.37 -> not reliable
+  early added effect =   3 x her rejection effect (size 0.0415): ratio 1.27, split-half +0.57 -> RELIABLE
+  early added effect =   4 x her rejection effect (size 0.0554): ratio 1.62, split-half +0.70 -> RELIABLE
+  late  added effect =   0 x her rejection effect (size 0.0000): ratio 0.92, split-half +0.04 -> not reliable
+  late  added effect =   1 x her rejection effect (size 0.0138): ratio 1.01, split-half +0.10 -> not reliable
+  late  added effect = 1.5 x her rejection effect (size 0.0208): ratio 1.04, split-half +0.17 -> not reliable
+  late  added effect =   2 x her rejection effect (size 0.0277): ratio 1.12, split-half +0.24 -> not reliable
+  late  added effect =   3 x her rejection effect (size 0.0415): ratio 1.34, split-half +0.40 -> not reliable
+  late  added effect =   4 x her rejection effect (size 0.0554): ratio 1.57, split-half +0.53 -> RELIABLE

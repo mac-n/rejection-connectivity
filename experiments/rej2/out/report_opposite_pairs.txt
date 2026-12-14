@@ -1,0 +1,8 @@
+OPPOSITE WRITERS TEST (Gemma 3 27B, 160 heads in layers 26-30, 12,720 pairs). EXPLORATORY. Prediction written 19:18.
+   failure five: Spearman(link change, s_i*s_j) = +0.011  (negative = opposite writers tighten);  mean link change opposite-sign minus same-sign pairs -0.0006
+      shuffle-the-scores null: 95% range -0.026 to +0.034; p (as or more negative) = 0.7750
+   without L30H14: +0.015 (null 95% -0.027 to +0.035; p = 0.8410); opposite minus same -0.0011
+   only the strongest quarter of writers (|s| top 25%, 780 pairs): -0.032; opposite minus same +0.0023
+   CONTROL, 300 random sets of 5 features (from the busier half): Spearman median -0.003, 5th-95th pct -0.021 to +0.023; failure five more negative than 16% of them
+base rate: 68% of the 160 heads push failure ON
+L30H14 top-10 tightening read partners pushing ON: 8/10; chance of >= 8 from random 10: 0.34

@@ -1,0 +1,37 @@
+REVERSE SWAP, olmo (1056 nodes). Replies 2 and 3 (t1, t2) averaged per conversation. EXPLORATORY. Prediction written 17:45 before data.
+   sanity t1_neu re-recorded vs earlier: 72 replies matched, activity r = 1.00000, max abs diff 0
+   sanity t2_neu re-recorded vs earlier: 72 replies matched, activity r = 1.00000, max abs diff 0
+   FORWARD  (rejection replies, rejection lines minus neutral lines): n = 72; size 0.0138, null 0.0063, ratio 2.18, split-half +0.83 -> RELIABLE
+   REVERSE  (neutral replies,   rejection lines minus neutral lines): n = 72; size 0.0156, null 0.0075, ratio 2.09, split-half +0.83 -> RELIABLE
+   THE TEST: r(forward, reverse) across all 557,040 links = +0.513   (noise ceiling about 0.91: reliabilities forward 0.91, reverse 0.90)
+   -> SAME direction: a rejection effect
+   if additive: rejection part R=(F+V)/2 size 0.0128; mismatch part M=(F-V)/2 size 0.0073; forward 0.0138, reverse 0.0156
+      share of the forward effect's variance in R vs M: 79% vs 21%
+   hub scores (heads), Spearman forward-reverse: +0.85
+   top 20 forward hubs also in reverse top 20: 16; in reverse top 100: 20 (chance about 1 and 2)
+   forward top 20 -> reverse rank; tighten share (50 strongest links up) forward / reverse; link agreement r:
+      # 1 L16H21  reverse rank     1   tighten  72% /  78%   link r +0.98
+      # 2 L16H23  reverse rank     2   tighten  82% /  88%   link r +0.85
+      # 3 L3H28   reverse rank    17   tighten  98% / 100%   link r +0.93
+      # 4 L21H19  reverse rank     7   tighten  68% /  56%   link r +0.85
+      # 5 L9H23   reverse rank     3   tighten  60% /  62%   link r +0.86
+      # 6 L15H16  reverse rank     5   tighten  76% /  66%   link r +0.80
+      # 7 L12H26  reverse rank     4   tighten  78% /  86%   link r +0.88
+      # 8 L9H10   reverse rank    11   tighten  70% /  80%   link r +0.83
+      # 9 L12H13  reverse rank    20   tighten  78% /  76%   link r +0.82
+      #10 L18H23  reverse rank    19   tighten  56% /  64%   link r +0.79
+      #11 L15H12  reverse rank    32   tighten  82% /  70%   link r +0.69
+      #12 L19H22  reverse rank    12   tighten  34% /  10%   link r +0.84
+      #13 L15H7   reverse rank     6   tighten  32% /  46%   link r +0.78
+      #14 L9H22   reverse rank    21   tighten  72% /  68%   link r +0.70
+      #15 L19H25  reverse rank    16   tighten  88% /  78%   link r +0.88
+      #16 L6H30   reverse rank    30   tighten  82% /  72%   link r +0.80
+      #17 L8H29   reverse rank    25   tighten  72% /  64%   link r +0.88
+      #18 L20H28  reverse rank    18   tighten  82% /  76%   link r +0.70
+      #19 L12H23  reverse rank    15   tighten  82% /  82%   link r +0.83
+      #20 L5H21   reverse rank    14   tighten  88% /  78%   link r +0.91
+   reverse top 10: L16H21 (forward rank 1), L16H23 (forward rank 2), L9H23 (forward rank 5), L12H26 (forward rank 7), L15H16 (forward rank 6), L15H7 (forward rank 13), L21H19 (forward rank 4), L24H2 (forward rank 52), L16H29 (forward rank 102), L21H4 (forward rank 524)
+   which heads carry each part (additive assumption): forward top 20 -> rank in the REJECTION part R / in the MISMATCH part M:
+      L16H21 1/57, L16H23 2/46, L3H28 6/673, L21H19 4/151, L9H23 3/129, L15H16 7/85, L12H26 5/268, L9H10 8/164, L12H13 13/223, L18H23 15/147, L15H12 23/79, L19H22 10/237, L15H7 9/82, L9H22 19/75, L19H25 11/426, L6H30 22/260, L8H29 18/557, L20H28 20/76, L12H23 14/216, L5H21 12/571
+   top 10 of the MISMATCH part M: L16H29 (forward rank 102), L16H26 (forward rank 28), L18H16 (forward rank 173), L13H4 (forward rank 32), L31H2 (forward rank 66), L15H5 (forward rank 49), L23H11 (forward rank 97), L14H4 (forward rank 325), L13H0 (forward rank 68), L21H15 (forward rank 362)
+   top 10 of the REJECTION part R: L16H21 (forward rank 1), L16H23 (forward rank 2), L9H23 (forward rank 5), L21H19 (forward rank 4), L12H26 (forward rank 7), L3H28 (forward rank 3), L15H16 (forward rank 6), L9H10 (forward rank 8), L15H7 (forward rank 13), L19H22 (forward rank 12)

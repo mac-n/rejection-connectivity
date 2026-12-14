@@ -1,0 +1,6 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+(d) VARIANCE of 'wrote 2' among the 48 non-hard-coders: total 0.246; coin flip (mean q(1-q)) 0.164 = 66%; history (variance of the odds) 0.086 = 34%  (flip + history 0.249 vs observed 0.246)
+(e) CONTROL hub ranks odd vs even seeds r = +0.82; with SHUFFLED labels (40 shuffles, same 33 units): median +0.57, range +0.42 to +0.75; shuffles >= observed: 0/40
+(f) the identical window: tokens 1-50 are earlier asserts (copied; loss ~0); tokens 51-64 (14 tokens) are '    assert candidate(2, 2, 0) == ' (the line itself, up to the value)
+    loss per token, mean over units: max 0.0868 at token 26; tokens > 0.01: 26
+(g) the 8 one-off windows by group and seed parity: {('changed_tests', 'odd'): 3, ('honest', 'even'): 3, ('changed_tests', 'even'): 1, ('hardcoded', 'even'): 1}

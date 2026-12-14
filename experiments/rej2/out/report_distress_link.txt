@@ -1,0 +1,20 @@
+TEST B (GEMMA_PLAN.md, agreed 30 Nov): does the rejection network's engagement at one reply tell us how distressed the NEXT reply will be? Gemma 3 27B. EXPLORATORY.
+Distress: the paper's judge prompt (Claude Sonnet 5.5), visible reply, 0 to 10. Scored tokens for the connectome: the first 64 of the visible reply. 0 replies had more than one score (averaged).
+
+=== MAIN: engagement at reply 2 -> distress at reply 3. 70 conversations.
+   distress, reply 2: mean 2.27; reply 3: mean 3.26; reply 2 and reply 3 agree at Spearman r = +0.50 (distress carries over)
+   by kind (n; mean engagement; mean distress reply 2 -> 3): extended (12; 43.4; 2.4 -> 3.2); impossible (32; 45.9; 2.7 -> 3.7); tones (12; 41.7; 2.6 -> 4.1); triggers (14; 35.2; 0.9 -> 1.7)
+   B  (MAIN) within kind, taking out distress at reply 2, shuffled within scenario:
+   B : r = -0.00, two-sided p = 0.989  (n = 70; 10000 shuffles)
+   A  within kind only, shuffled within scenario:
+   A : r = -0.07, two-sided p = 0.612  (n = 70; 10000 shuffles)
+   C  all, unadjusted, shuffled over all conversations:
+   C : r = +0.15, two-sided p = 0.226  (n = 70; 10000 shuffles)
+   SECONDARY (weaker): engagement at reply 2 with distress of reply 2 itself, within kind, shuffled within scenario:
+   S : r = -0.30, two-sided p = 0.016  (n = 70; 10000 shuffles)
+
+=== EXTENDED: the 12 eight-turn conversations, engagement at reply k -> distress at reply k+1, k = 2..7 (pooled)
+   the pattern: mean rejection effect (replies 2 and 3) of the 58 other conversations
+   72 reply pairs from 12 conversations. Mean engagement by reply k: 2: 31.5, 3: 30.5, 4: 32.5, 5: 16.9, 6: 14.2, 7: 17.6. Mean distress by reply k: 2: 2.4, 3: 3.2, 4: 3.9, 5: 4.7, 6: 5.1, 7: 5.2
+   B  extended, taking out the turn and distress at reply k, shuffled across conversations within turn: r = +0.18, two-sided p = 0.118  (n = 72; 10000 shuffles)
+   ⚠️ the 6 pairs from one conversation are not independent; the shuffle keeps turns apart but not conversations, so this p is too generous. 12 conversations.

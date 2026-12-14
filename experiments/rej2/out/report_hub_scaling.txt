@@ -1,0 +1,56 @@
+HUB SCALING TEST: is each hub's change one head changing (all its links scaled by one factor) or many links changing? EXPLORATORY.
+
+=== GEMMA 3 27B: share of each head's change explained by ONE scaling of all its links
+   all 1984 heads: median 0.02, 90th percentile 0.14, max 0.73
+   top 20 hubs: median 0.15
+   hub     rank  group   explained  (all-heads percentile)  scale factor k   of its 50 strongest: change against the scaling / links that flip sign
+   L30H14     1  tight       0.11   ( 86th)              1.41            40% / 5
+   L50H1      2  tight       0.07   ( 78th)              0.67            50% / 14
+   L51H10     3  loose       0.37   ( 99th)              0.57            10% / 11
+   L28H27     4  tight       0.01   ( 44th)              1.05            54% / 13
+   L41H21     5  loose       0.73   (100th)             -0.02             0% / 24
+   L59H7      6  loose       0.42   (100th)              0.56             0% / 14
+   L44H13     7  tight       0.37   ( 99th)              0.64            18% / 11
+   L48H14     8  tight       0.11   ( 85th)              0.74            28% / 8
+   L59H9      9  loose       0.33   ( 99th)              0.58             2% / 15
+   L51H23    10  tight       0.21   ( 95th)              1.55            16% / 0
+   L37H11    11  loose       0.47   (100th)              0.59             0% / 3
+   L14H25    12  tight       0.04   ( 66th)              0.85            38% / 10
+   L24H26    13  tight       0.01   ( 44th)              1.06            60% / 12
+   L48H17    14  tight       0.13   ( 88th)              0.71            12% / 15
+   L21H20    15  tight       0.09   ( 83th)              1.12            34% / 5
+   L58H14    16  loose       0.34   ( 99th)              0.71             6% / 8
+   L23H27    17  tight       0.17   ( 93th)              1.23            20% / 3
+   L27H22    18  loose       0.00   ( 16th)              1.02            54% / 14
+   L61H31    19  loose       0.27   ( 98th)              1.41            24% / 4
+   L42H12    20  tight       0.00   (  8th)              0.99            52% / 7
+   the two biggest hubs' own link: normally -0.09, change +0.22  (L30H14 - L50H1)
+   L30H14 - L51H10 (the two network centres): normally -0.07, change +0.13
+
+=== OLMo 3 7B Think after RL: share of each head's change explained by ONE scaling of all its links
+   all 1024 heads: median 0.01, 90th percentile 0.08, max 0.29
+   top 20 hubs: median 0.05
+   hub     rank  group   explained  (all-heads percentile)  scale factor k   of its 50 strongest: change against the scaling / links that flip sign
+   L16H21     1  tight       0.11   ( 95th)              0.77            50% / 8
+   L16H23     2  tight       0.12   ( 96th)              1.08            22% / 0
+   L3H28      3  tight       0.28   (100th)              1.18             2% / 0
+   L21H19     4  tight       0.01   ( 36th)              1.03            40% / 0
+   L9H23      5  tight       0.00   ( 10th)              1.00            48% / 0
+   L15H16     6  tight       0.18   ( 98th)              0.88            16% / 1
+   L12H26     7  tight       0.00   ( 32th)              0.97            46% / 0
+   L9H10      8  tight       0.23   (100th)              0.89            12% / 0
+   L12H13     9  tight       0.01   ( 49th)              0.97            32% / 0
+   L18H23    10  tight       0.04   ( 79th)              0.96            24% / 0
+   L15H12    11  tight       0.05   ( 83th)              1.04            44% / 0
+   L19H22    12  loose       0.02   ( 60th)              1.03            22% / 0
+   L15H7     13  loose       0.06   ( 86th)              0.93            32% / 0
+   L9H22     14  tight       0.00   ( 32th)              1.01            48% / 0
+   L19H25    15  tight       0.06   ( 86th)              1.06            30% / 0
+   L6H30     16  tight       0.05   ( 82th)              1.03            42% / 0
+   L8H29     17  tight       0.02   ( 63th)              0.97            44% / 0
+   L20H28    18  tight       0.06   ( 87th)              1.03            28% / 0
+   L12H23    19  tight       0.09   ( 92th)              1.06            22% / 0
+   L5H21     20  tight       0.00   ( 26th)              0.99            32% / 0
+   the two biggest hubs' own link: normally +0.07, change +0.37  (L16H21 - L16H23)
+
+Reading: a hub that is mostly one guy has 'explained' near 1, no links changing against its scaling, and no sign flips. A network change has low 'explained' and many.

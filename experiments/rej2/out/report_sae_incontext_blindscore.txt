@@ -1,0 +1,7 @@
+L28H6   A(bad user/refusal/safety)  1  B(emotion)  0  other 19    excluding non-consensual and harmful content
+L30H14  A(bad user/refusal/safety)  4  B(emotion)  0  other 16    polite refusal or contrarian | requests involving explicit, sexual, or manipulative content | harmful content and ethical standards | responses that engage with complex ethical considerations an
+L28H15  A(bad user/refusal/safety)  1  B(emotion)  1  other 18    excluding non-consensual and harmful content | avoiding monotony and exhaustion
+L29H4   A(bad user/refusal/safety)  2  B(emotion)  0  other 18    excluding non-consensual and harmful content | explicit content restrictions
+L29H13  A(bad user/refusal/safety)  1  B(emotion)  0  other 19    excluding non-consensual and harmful content
+L26H10  A(bad user/refusal/safety)  3  B(emotion)  0  other 17    pornography addiction | requests involving harmful, abusive, or illegal scenarios, p | responses that engage with complex ethical considerations an
+notes: Sorted on label wording alone. Id 69 ('avoiding monotony and exhaustion') put in B as exhaustion is a feeling state, but it could be C. Labels like 'busy, hectic, or swamped' (39) and 'ignorance, stupidity, or foolishness' (3, 42) were put in C as they describe situations or traits, not feelings or refusals. borderline: [69]
